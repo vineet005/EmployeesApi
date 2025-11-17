@@ -1,0 +1,29 @@
+# Build folders
+bin/
+obj/
+
+# VS settings
+.vs/
+.vscode/
+.idea/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Databases
+*.db
+
+# Sensitive / local config
+appsettings.*.json
+secrets.json
+.env
+
+# Certificates
+*.pfx
+*.publishsettings
